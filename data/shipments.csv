@@ -1,0 +1,5 @@
+po_id,supplier,origin_port,dest_port,eta_planned,value,priority
+PO-1001,Acme Exports,Chennai,Singapore,2025-09-25,350000,H
+PO-1002,Marina Textiles,Chennai,Colombo,2025-10-03,120000,M
+PO-1003,Omega Plastics,Tuticorin,Bangkok,2025-09-28,480000,H
+PO-1004,Kaveri Foods,Chennai,Jakarta,2025-09-20,90000,L

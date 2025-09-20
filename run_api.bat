@@ -1,0 +1,3 @@
+@echo off
+echo Starting FastAPI on http://localhost:8000 ...
+uvicorn api.main:app --reload --port 8000
